@@ -14,9 +14,9 @@
 
 | Project | Description | Target Platform | License |
 | :--- | :--- | :--- | :--- |
-| **LuciaUI** | Minimalist 2D `#373737` dark surface skin (`skin.lucia`) | Kodi 21.x Omega | GPL-2.0 |
-| **AngadLauncher** | 10-foot Roku-inspired HTPC launcher built in C++ | Windows / Linux | GPL-3.0 |
-| **Galaxy News** | Privacy-focused cross-platform RSS aggregator | Cross-Platform | GPL-2.0 |
+| **LuciaUI** | Minimalist 2D dark surface skin with the Confluence layout | Kodi 21.x Omega | GPL-2.0 |
+| **Horzion** | 10-foot Roku inspired HTPC launcher built in C++ | Windows / Linux | GPL-3.0 |
+| **Galaxy News** | Privacy focused cross platform RSS reader | Cross-Platform | GPL-2.0 |
 
 ---
 
